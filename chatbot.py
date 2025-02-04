@@ -111,7 +111,7 @@ Answer:
 """
 
 # Load model
-model = OllamaLLM(model="mistral")
+model = OllamaLLM(model="llama3.2:1b")
 prompt = ChatPromptTemplate.from_template(template)
 chain = prompt | model
 
